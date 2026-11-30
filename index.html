@@ -48,14 +48,14 @@ if(!window.supabase?.createClient){throw new Error('Biblioteca Supabase não car
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
 const defaultProducts=[
  {id:'seed-1',name:'Tênis Olympikus Original - Anyway 2',cat:'Calçados',image:'images/produto-01.jpg',price:180,active:true},
- {id:'seed-2',name:'Câmera Panorama Wi-Fi',cat:'Eletrônicos',image:'images/produto-02.jpg',price:130,active:true},
- {id:'seed-3',name:'Câmera IP Inteligente Wi-Fi HD',cat:'Eletrônicos',image:'images/produto-03.jpg',price:150,active:true},
- {id:'seed-4',name:'Micro Retífica Titanium Turbo',cat:'Ferramentas',image:'images/produto-04.jpg',price:299.99,active:true},
- {id:'seed-5',name:'Mochila feminina em couro ecológico',cat:'Bolsas e mochilas',image:'images/produto-05.jpg',price:100,active:true},
- {id:'seed-6',name:'Garrafa térmica 1 litro',cat:'Casa e utilidades',image:'images/produto-06.jpg',price:40,active:true},
- {id:'seed-7',name:'Mochila espaçosa e resistente',cat:'Bolsas e mochilas',image:'images/produto-07.jpg',price:60,active:true},
- {id:'seed-8',name:'Mouse Pad Gamer Exboom',cat:'Eletrônicos',image:'images/produto-08.jpg',price:50,active:true},
- {id:'seed-9',name:'Omeleteira elétrica Lenoxx Gourmet Inox',cat:'Eletrodomésticos',image:'images/produto-09.jpg',price:199.99,active:true}
+ {id:'seed-2',name:'Câmera Panorama Wi-Fi',cat:'Eletrônicos',image:'produto-02.jpg',price:130,active:true},
+ {id:'seed-3',name:'Câmera IP Inteligente Wi-Fi HD',cat:'Eletrônicos',image:'produto-03.jpg',price:150,active:true},
+ {id:'seed-4',name:'Micro Retífica Titanium Turbo',cat:'Ferramentas',image:'produto-04.jpg',price:299.99,active:true},
+ {id:'seed-5',name:'Mochila feminina em couro ecológico',cat:'Bolsas e mochilas',image:'produto-05.jpg',price:100,active:true},
+ {id:'seed-6',name:'Garrafa térmica 1 litro',cat:'Casa e utilidades',image:'produto-06.jpg',price:40,active:true},
+ {id:'seed-7',name:'Mochila espaçosa e resistente',cat:'Bolsas e mochilas',image:'produto-07.jpg',price:60,active:true},
+ {id:'seed-8',name:'Mouse Pad Gamer Exboom',cat:'Eletrônicos',image:'produto-08.jpg',price:50,active:true},
+ {id:'seed-9',name:'Omeleteira elétrica Lenoxx Gourmet Inox',cat:'Eletrodomésticos',image:'produto-09.jpg',price:199.99,active:true}
 ];
 let products=[],category='Todos',cart={},editingId=null,isAdmin=false;
 const money=v=>Number(v).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
