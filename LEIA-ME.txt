@@ -1,0 +1,21 @@
+E & A VARIEDADES — SITE COM SUPABASE
+
+ARQUIVOS
+- index.html: site atualizado e conectado ao projeto Supabase informado.
+- images/: fotos iniciais dos nove produtos.
+- supabase_setup.sql: estrutura do banco, políticas de segurança e cadastro inicial dos produtos.
+
+PUBLICAÇÃO
+1. Faça backup do site atual.
+2. Envie/substitua o index.html e a pasta images para a hospedagem, mantendo a mesma estrutura.
+3. Não renomeie a pasta images.
+
+SUPABASE
+O site usa o projeto https://kkujikbqxwecqdazzetu.supabase.co, a tabela public.products, a tabela public.admin_users e o bucket product-images.
+A chave publishable fica no navegador e depende das políticas RLS do SQL. Nunca coloque uma chave secret/service_role no HTML.
+
+PAINEL ADMINISTRATIVO
+O botão “Acessar painel administrativo” fica no final da página. Entre com o e-mail e a senha do usuário criado em Supabase Authentication. O UUID desse usuário precisa estar cadastrado em public.admin_users.
+
+IMPORTANTE
+Se você já executou o supabase_setup.sql e já cadastrou o UUID do administrador, não precisa executar novamente. Se ainda não executou o SQL, execute-o no SQL Editor do Supabase antes de publicar.
